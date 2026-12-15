@@ -106,20 +106,12 @@ h1 em, h2 em { color: var(--brown); font-weight: 500; }
 
 .gallery { background: var(--paper); }
 .gallery-heading { margin-bottom: 35px; }
-.gallery-grid { display: grid; grid-template-columns: 1.28fr 1fr 1fr; grid-template-rows: 190px 190px; gap: 14px; }
-.gallery-item { position: relative; min-width: 0; min-height: 0; margin: 0; overflow: hidden; background: var(--sand); }
+.gallery-grid { display: grid; grid-template-columns: minmax(0, 780px); justify-content: center; }
+.gallery-item { position: relative; height: 410px; min-width: 0; min-height: 0; margin: 0; overflow: hidden; background: var(--sand); }
 .gallery-item::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(25,21,17,.62)); content: ""; pointer-events: none; }
-.gallery-main { grid-row: span 2; }
 .gallery-item > img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
 .gallery-item:hover > img { transform: scale(1.035); }
 .gallery-item figcaption { position: absolute; z-index: 1; bottom: 15px; left: 16px; color: white; font-size: 11px; font-weight: 600; }
-.gallery-placeholder { display: grid; place-items: center; }
-.gallery-one { background: #e7ded0; }
-.gallery-two { background: #e9e4dc; }
-.gallery-three { background: #e2d7c7; }
-.placeholder-icon { color: #967b5f; font: 500 54px/1 var(--serif); opacity: .7; }
-.gallery-placeholder::after { background: linear-gradient(transparent, rgba(52,42,33,.52)); }
-.gallery-placeholder figcaption { font-size: 10px; }
 
 .testimonials { position: relative; overflow: hidden; background: var(--brown-dark); color: var(--paper); text-align: center; }
 .testimonial-wrap { position: relative; max-width: 620px; }
@@ -214,10 +206,9 @@ h1 em, h2 em { color: var(--brown); font-weight: 500; }
   .about-copy > p { font-size: 12px; }
   .feature-list { gap: 14px; margin-block: 23px; }
   .gallery-heading { margin-bottom: 25px; }
-  .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 220px 145px 145px; gap: 10px; }
-  .gallery-main { grid-column: span 2; grid-row: auto; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-item { height: 260px; }
   .gallery-item figcaption { bottom: 11px; left: 11px; }
-  .gallery-placeholder figcaption { font-size: 9px; }
   .testimonial-wrap h2 { font-size: 36px; }
   .testimonial-wrap > p { font-size: 12px; }
   .contact-grid { grid-template-columns: 1fr; gap: 31px; }
